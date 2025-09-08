@@ -1,0 +1,29 @@
+{
+  "name": "zinkbad-calendar",
+  "version": "1.0.0",
+  "description": "Zinkbad Club event calendar scraper and ICS generator",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "fly:deploy": "fly deploy",
+    "docker:build": "docker build -t zinkbad-calendar .",
+    "docker:run": "docker run -p 3000:3000 zinkbad-calendar"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.6.2",
+    "ics": "^2.44.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
